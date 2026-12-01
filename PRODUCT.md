@@ -56,7 +56,7 @@ Honest limits the Hive site states and this site must not contradict: not yet 1.
 ## Evidence on Hand
 
 - The four projects above, with live links.
-- Real Hive material lives in the current tour at hive-lang.run: 74 slides (`/1`…`/74`, contents at `/contents`, Portuguese at `?lang=pt`). Slide 70 ("What an error looks like") prints real `hive check` output; slides 18 (bounds), 26 (lengths), 33 (func and proc), 35 (async) and 38 (services) hold the rules quoted on this site. Compiler and releases: `https://github.com/R0DR160HM/hive-lang`.
+- Real Hive material lives in the current tour at hive-lang.run: 74 slides (`/1`…`/74`, contents at `/contents`, Portuguese at `?lang=pt`). Slide 70 ("What an error looks like") prints real `hive check` output; slides 18 (bounds), 26 (lengths), 33 (func and proc), 35 (async) and 38 (services) hold the rules quoted on this site. Compiler and releases: `https://github.com/hive-land/hive`.
 - An older, bilingual 161-step tour was removed from this repo in commit `f06a463` (`git show f06a463^:hive/tour.html`). Its syntax is out of date (e.g. services no longer avoid `mut` state); never quote it without checking the live tour.
 - Constellation data with per-figure sourcing notes in `ocean.js`.
 - Absent, never to be fabricated: employer names, job history, testimonials, metrics or benchmarks for Hive, user counts, download numbers, press, a photo of Rodrigo, written articles.
